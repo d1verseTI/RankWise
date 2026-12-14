@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: RankWise
+## Notes: Which rank of each damage and healing spell is the wise pick: amount, per second and per mana for every rank, in a table and in spell tooltips. /rw
+## Author: drago
+## Version: 2.0.0
+## X-Flavor: Forever
+## SavedVariables: RankWiseDB
+
+RankWise.lua
+Tooltip.lua
